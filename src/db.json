@@ -1,0 +1,22 @@
+{
+   "notas" : [
+   {
+          "id": 1,
+          "text": "Aprender React",
+          "completed": false
+    },
+    {
+        "id": 2,
+        "text": "Hacer ejercicio",
+        "completed": true
+    },
+    {
+        "id": 2,
+        "text": "Leer un libro",
+        "completed": false
+    }
+
+   ]
+ }
+
+ 
